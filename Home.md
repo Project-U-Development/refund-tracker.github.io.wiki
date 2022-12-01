@@ -4,7 +4,4 @@
 1. Order return.
 1. Refund tracking for returned order.
 ## Map of user needs:
-> Problems users
-***
-
-Opportunities and solutions
+> Problems users > Opportunities and solutions
