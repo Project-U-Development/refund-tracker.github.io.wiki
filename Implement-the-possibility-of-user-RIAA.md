@@ -69,6 +69,7 @@ If a complete match between login and e-mail is not found, the System proceeds t
 If an account is found, the System does not register the user and reports: "An account with this e-mail already exists. Log in."
 
 **Saving account data (e-mail).**
+
 An unregistered user initiated and successfully completed registration in the System using e-mail. After successful registration, the System registers the user's account and notifies him of the successful creation of the account.
 Message text:
 
