@@ -21,7 +21,7 @@ The user is a resident or a non-resident, company a resident or company a non-re
               <table border = "4"  width = "50%" cellpadding = "5">
 <tr>
                   <th > № </th>
-                  <th > Problems users </th>
+                  <th > User problems</th>
                   <th > Opportunities and solutions </th>
                   <th > Step </th>
 </tr>
