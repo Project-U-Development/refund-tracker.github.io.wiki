@@ -50,6 +50,7 @@ Requirements for e-mail:
 * mandatory presence of at least one character "." in the domain name;
 * there must be at least 2 characters between the dot and the "@" symbol;
 * there must be at least four characters to the left of "@".
+
 Password requirements:
 * number of characters [8-14];
 * available characters [0-9,A-Z, a-z];
