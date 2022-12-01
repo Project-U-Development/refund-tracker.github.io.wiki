@@ -53,4 +53,17 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 8. Implement the ability to change its Refund status.
 9. Implement the possibility of working with the Refunds magazine.
 
+### 2 step:
+1. Creation of the “Refund Tracker” web application:
+* Implement the possibility of adding and storing a photo of the Refund code.
+* Implement the ability to send a message to remind you about the need to check the account.
+2. Creation of the "Refund Tracker" mobile application.
+* Implement the possibility of registering a new user.
+* Implement the possibility of user registration.
+* Implement the ability to create a Refund.
+* Implement the Refund modification option.
+* Implement the ability to delete Refund.
+* Implement the ability to change its Refund status.
+* Implement the possibility of working with the Refunds magazine.
+
 ## [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)
