@@ -155,6 +155,18 @@ The team wants to validate the use of the service.</td>
 <tr>
                   <td> 3.8 </td>
                   <td> </td>
+                  <td> Implement the possibility of adding and storing a photo of the Refund code.</td>
+                  <td>2 step</td>
+</tr>
+<tr>
+                  <td> 3.9 </td>
+                  <td> </td>
+                  <td> Implement the ability to send a message to remind you about the need to check the account.</td>
+                  <td>2 step</td>
+</tr>
+<tr>
+                  <td> 3.10 </td>
+                  <td> </td>
                   <td> Online tracking of the appearance of funds for the return of the order on the User's account.</td>
                   <td>3 step</td>
 </tr>
