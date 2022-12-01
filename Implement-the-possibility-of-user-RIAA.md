@@ -77,6 +77,6 @@ Message text:
 
 After that, the data will be saved and the user will be redirected to the System page where the registration was made.
 
-**Authentication and authorization the user:**
+### Authentication and authorization the user:
 
 After entering the login email, the System must authenticate the User of the information resource. After successful authentication, the User must be authorized.
