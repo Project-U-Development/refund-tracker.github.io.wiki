@@ -41,7 +41,7 @@ The team wants to validate the use of the service.</td>
 <tr>
                   <td> 2 </td>
                   <td> The customer wants to perform refund control for the returned order</td>
-                  <td> Creation of the “Refund Tracker” web application</td>
+                  <td> Creation of the “Refund Tracker” web application. [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>
                   <td>1 step</td>
 </tr>
 <tr>
@@ -172,5 +172,3 @@ The team wants to validate the use of the service.</td>
 </tr>
               </table>
 </body>
-
-## [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)
