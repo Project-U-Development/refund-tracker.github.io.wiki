@@ -22,11 +22,11 @@
 </body>
 
 # Purpose
-1 step:
+## 1 step:
 Refund Tracker is a functional system that performs the task of tracking refunds for a returned order and allows you to manage the refund tracking process through a web interface.
 
-2nd stage:
-Refund Tracker is a functional system that performs the task of tracking refunds for a returned order and allows you to manage and control the refund tracking process through a web interface and a mobile application.
+## 2 step:
+Refund Tracker is a functional system that performs the task of tracking refunds for a returned order and allows you to manage **and control** the refund tracking process through a web interface **and a mobile application**.
 
-3rd stage:
-Online refund tracking for order returns.
+## 3 step:
+Refund Tracker is a functional system that performs the task of tracking refunds for a returned order and allows you to manage and control the process of **online **refund tracking through a web interface and a mobile application.
