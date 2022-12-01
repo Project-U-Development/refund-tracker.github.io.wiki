@@ -43,6 +43,7 @@ The user can register using his e-mail account. User registration using the "e-m
 An unregistered user goes to the registration page and initiates it using e-mail, enters e-mail, password, gives consent to data processing and initiates registration.
 
 The system checks the compliance of the entered e-mail and password with the requirements.
+
 Requirements for e-mail:
 * mailbox@hostname;
 * a-z, 0-9, ".", "-", "_";
