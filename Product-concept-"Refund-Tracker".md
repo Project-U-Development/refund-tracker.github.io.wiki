@@ -18,20 +18,37 @@ The user is user a resident or a non-resident, company a resident or company a n
 
 ## Map of user needs:
 <body>
-              <table border = "3"  width = "50%" cellpadding = "5">
-                  <tr>
+              <table border = "4"  width = "50%" cellpadding = "5">
+<tr>
+                  <th > № </th>
                   <th > Problems users </th>
                   <th > Opportunities and solutions </th>
-                  </tr>
-                  <tr>
-                  <td> The customer wants to perform refund control for the returned order</td>
-                  <td> text</td>
+                  <th > Step </th>
+</tr>
+<tr>
+                  <td> 1 </td>
+                  <td> The team wants to check users interest in the service.
+The team wants to validate the use of the service.</td>
+                  <td> Create a "fake door", example Create form "Write to us":
+1. Full name.
+2. E-mail address.
+3. Phone number.
+4. Message text.
+5. Button "Send".
+ </td>
                   <td>1 step</td>
-                  </tr>
+</tr>
+<tr>
+                  <td> 2 </td>
+                  <td> The customer wants to perform refund control for the returned order</td>
+                  <td> </td>
+                  <td>1 step</td>
+</tr>
 <tr>
                   <td> text</td>
                   <td> text</td>
-                  </tr>
+                  <td> text</td>
+                  <td>1 step</td></tr>
               </table>
 </body>
 
