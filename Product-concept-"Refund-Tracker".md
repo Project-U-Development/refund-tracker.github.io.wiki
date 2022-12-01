@@ -36,4 +36,22 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 1. The user is company a resident
 1. The user is company a non-resident
 
+## Product description:
+### 1 step:
+1. Creation of the “Refund Tracker” web application:
+1. Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, namely:
+Create a "Write to us" form:
+>  Full name.
+>  E-mail address.
+>  Phone number.
+>  Message text.
+>  Button "Send".
+3. Implement the possibility of registering a new user.
+4. Implement the possibility of user registration.
+5. Implement the ability to create a Refund.
+6. Implement the Refund modification option.
+7. Implement the ability to delete Refund.
+8. Implement the ability to change its Refund status.
+9. Implement the possibility of working with the Refunds magazine.
+
 ## [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)
