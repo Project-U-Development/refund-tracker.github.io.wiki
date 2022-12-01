@@ -1,7 +1,7 @@
 ## Description process:
-1. Placing an order / Placing an online order.
-1. Order return.
-1. Refund tracking for returned order.
+1. The client places an order / The client places an order online.
+1. The client ordered a return.
+1. The client refund tracking for a returned order.
 
 ## Purpose
 ### 1 step:
