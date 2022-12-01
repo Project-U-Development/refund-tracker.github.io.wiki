@@ -1,0 +1,1 @@
+Create a mechanism for registration, identification, authentication and authorization (RIAA) for the user, which provides the opportunity to carry out RIAA using e-mail.
