@@ -35,3 +35,5 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 1. The user is a citizen a non-resident 
 1. The user is company a resident
 1. The user is company a non-resident
+
+## [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)
