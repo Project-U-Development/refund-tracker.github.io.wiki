@@ -19,7 +19,8 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 1. The user is company a resident
 1. The user is company a non-resident
 
-## Map of user a resident needs:
+## Map of user:
+1. User a resident needs:
 <body>
               <table border = "2"  width = "50%" cellpadding = "5">
                   <tr>
@@ -37,7 +38,7 @@ Refund Tracker is a functional system that performs the task of tracking refunds
               </table>
 </body>
 
-## Map of user a non-resident needs:
+2. User a non-resident needs:
 <body>
               <table border = "2"  width = "50%" cellpadding = "5">
                   <tr>
@@ -55,7 +56,7 @@ Refund Tracker is a functional system that performs the task of tracking refunds
               </table>
 </body>
 
-## Map of company a resident needs:
+3. Company a resident needs:
 <body>
               <table border = "2"  width = "50%" cellpadding = "5">
                   <tr>
@@ -73,7 +74,7 @@ Refund Tracker is a functional system that performs the task of tracking refunds
               </table>
 </body>
 
-## Map of company a non-resident needs:
+4. Company a non-resident needs:
 <body>
               <table border = "2"  width = "50%" cellpadding = "5">
                   <tr>
