@@ -44,7 +44,7 @@ An unregistered user goes to the registration page and initiates it using e-mail
 
 The system checks the compliance of the entered e-mail and password with the requirements.
 
-Requirements for e-mail:
+**Requirements for e-mail:**
 * mailbox@hostname;
 * a-z, 0-9, ".", "-", "_";
 * mandatory presence of the "@" symbol, which separates the user name of the postal system from the domain name;
@@ -52,10 +52,15 @@ Requirements for e-mail:
 * there must be at least 2 characters between the dot and the "@" symbol;
 * there must be at least four characters to the left of "@".
 
-Password requirements:
+**Password requirements:**
 * number of characters [8-14];
 * available characters [0-9,A-Z, a-z];
 * the alphanumeric part of the password must contain both lowercase and uppercase letters.
 
 The password requirements must be displayed to the user below the password input field and in case the password value is not entered in accordance with the requirements.
 If the entered e-mail and password do not meet the requirements, the System does not allow the user to initiate registration.
+
+**Search for an account by the entered e-mail, which acts as a login.**
+The system checks the accounts in the database on the server for the presence and complete coincidence of login e-mails with already registered accounts.
+If a complete match between login and e-mail is not found, the System proceeds to e-mail confirmation by sending a message with a link.
+If an account is found, the System does not register the user and reports: "An account with this e-mail already exists. Log in."
