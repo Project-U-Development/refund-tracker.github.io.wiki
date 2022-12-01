@@ -29,3 +29,9 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 
 ### 3 step:
 Refund Tracker is a functional system that performs the task of tracking refunds for a returned order and allows you to manage and control the process of **online** refund tracking through a web interface and a mobile application.
+
+## Users:
+1. The user is a citizen a resident 
+1. The user is a citizen a non-resident 
+1. The user is company a resident
+1. The user is company a non-resident
