@@ -4,6 +4,29 @@
 1. Order return.
 1. Refund tracking for returned order.
 ## Map of user needs:
-> Problems users 
+<body>
+              <table border = "2"  width = "50%" cellpadding = "5">
+                  <tr>
+                  <th > Problems users </th>
+                  <th > Opportunities and solutions </th>
+                  </tr>
+                  <tr>
+                  <td> text</td>
+                  <td> text</td>
+                  </tr>
+<tr>
+                  <td> text</td>
+                  <td> text</td>
+                  </tr>
+              </table>
+</body>
 
-> Opportunities and solutions
+# Purpose
+1 step:
+Refund Tracker is a functional system that performs the task of tracking refunds for a returned order and allows you to manage the refund tracking process through a web interface.
+
+2nd stage:
+Refund Tracker is a functional system that performs the task of tracking refunds for a returned order and allows you to manage and control the refund tracking process through a web interface and a mobile application.
+
+3rd stage:
+Online refund tracking for order returns.
