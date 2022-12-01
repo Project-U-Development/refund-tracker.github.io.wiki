@@ -72,7 +72,7 @@ The team wants to validate the use of the service.</td>
 * Implement the Refund modification option.
 * Implement the ability to delete Refund.
 * Implement the ability to change its Refund status.
-* Implement the possibility of working with the Refunds magazine.
+* Implement the possibility of working with the Refunds list.
 
 ### 2 step:
 1. Creation of the “Refund Tracker” web application [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
