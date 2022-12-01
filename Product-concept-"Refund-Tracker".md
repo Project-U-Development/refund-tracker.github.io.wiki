@@ -66,7 +66,7 @@ The team wants to validate the use of the service.</td>
 
 2. Creation of the “Refund Tracker” web application 
 [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
-* Implement the possibility of registering a new user[registering a new user](https://github.com/Project-U-Development/refund-tracker.github.io/wiki/Implement-the-possibility-of-user-RIAA).
+* Implement the possibility of [registering a new user](https://github.com/Project-U-Development/refund-tracker.github.io/wiki/Implement-the-possibility-of-user-RIAA).
 * Implement the possibility of user [registration, identification, authentication and authorization](https://github.com/Project-U-Development/refund-tracker.github.io/wiki/Implement-the-possibility-of-user-RIAA).
 * Implement the ability to create a Refund.
 * Implement the Refund modification.
