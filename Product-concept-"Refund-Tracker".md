@@ -52,20 +52,22 @@ The team wants to validate the use of the service.</td>
 
 ## Product description:
 ### 1 step:
-1.1 Creation of the “Refund Tracker” web application [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
-1.2 Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, example Form "Write to us" create:
+1.  Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, example Form "Write to us" create:
 * Full name.
 * E-mail address.
 * Phone number.
 * Message text.
 * Button "Send".
-1.3 Implement the possibility of registering a new user.
-1.4 Implement the possibility of user registration.
-1.5 Implement the ability to create a Refund.
-1.6 Implement the Refund modification option.
-1.7 Implement the ability to delete Refund.
-1.8 Implement the ability to change its Refund status.
-1.9 Implement the possibility of working with the Refunds magazine.
+
+2. Creation of the “Refund Tracker” web application 
+[Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
+* Implement the possibility of registering a new user.
+* Implement the possibility of user registration.
+* Implement the ability to create a Refund.
+* Implement the Refund modification option.
+* Implement the ability to delete Refund.
+* Implement the ability to change its Refund status.
+* Implement the possibility of working with the Refunds magazine.
 
 ### 2 step:
 1. Creation of the “Refund Tracker” web application [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
