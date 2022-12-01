@@ -57,7 +57,7 @@ The team wants to validate the use of the service.</td>
 
 ## Product Description:
 ### 1 step:
-1.  Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, example Form "Write to us" create:
+1.  Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, create Form "Write to us":
 * Full name.
 * E-mail address.
 * Phone number.
