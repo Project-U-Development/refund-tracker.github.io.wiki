@@ -47,8 +47,6 @@ The team wants to validate the use of the service.</td>
                   <td> Creation of the "Refund Tracker" mobile application.</td>
                   <td>2 step</td>
 </tr>
-
-
               </table>
 </body>
 
