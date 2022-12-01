@@ -14,67 +14,9 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 Refund Tracker is a functional system that performs the task of tracking refunds for a returned order and allows you to manage and control the process of **online** refund tracking through a web interface and a mobile application.
 
 ## Users:
-1. The user is user a resident 
-1. The user is user a non-resident 
-1. The user is company a resident
-1. The user is company a non-resident
+The user is user a resident or a non-resident, company a resident or company a non-resident
 
-## Map of user:
-1. User a resident needs:
-<body>
-              <table border = "2"  width = "50%" cellpadding = "5">
-                  <tr>
-                  <th > Problems users </th>
-                  <th > Opportunities and solutions </th>
-                  </tr>
-                  <tr>
-                  <td> text</td>
-                  <td> text</td>
-                  </tr>
-<tr>
-                  <td> text</td>
-                  <td> text</td>
-                  </tr>
-              </table>
-</body>
-
-2. User a non-resident needs:
-<body>
-              <table border = "2"  width = "50%" cellpadding = "5">
-                  <tr>
-                  <th > Problems users </th>
-                  <th > Opportunities and solutions </th>
-                  </tr>
-                  <tr>
-                  <td> text</td>
-                  <td> text</td>
-                  </tr>
-<tr>
-                  <td> text</td>
-                  <td> text</td>
-                  </tr>
-              </table>
-</body>
-
-3. Company a resident needs:
-<body>
-              <table border = "2"  width = "50%" cellpadding = "5">
-                  <tr>
-                  <th > Problems users </th>
-                  <th > Opportunities and solutions </th>
-                  </tr>
-                  <tr>
-                  <td> text</td>
-                  <td> text</td>
-                  </tr>
-<tr>
-                  <td> text</td>
-                  <td> text</td>
-                  </tr>
-              </table>
-</body>
-
-4. Company a non-resident needs:
+## Map of user needs:
 <body>
               <table border = "2"  width = "50%" cellpadding = "5">
                   <tr>
