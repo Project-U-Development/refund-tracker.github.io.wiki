@@ -29,7 +29,7 @@ The user is a resident or a non-resident, company a resident or company a non-re
                   <td> 1 </td>
                   <td> The team wants to create a library of unified components</td>
                   <td> Create a library of unified components.
- </td>
+                  <td>1 step</td> </td>
 <tr>
                   <td> 2 </td>
                   <td> The team wants to check users interest in the service.
