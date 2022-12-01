@@ -77,6 +77,18 @@ Message text:
 
 After that, the data will be saved and the user will be redirected to the System page where the registration was made.
 
+### User identification:
+
+User identification in the system is ensured by sending a request with the parameters:
+client_id;
+client_secret;
+email
+
 ### User authentication and authorization:
 
 After entering the login email, the System must authenticate the User of the information resource. After successful authentication, the User must be authorized.
+
+### Process description:
+
+The system receives the request, identifies the client by email and proceeds to client authentication. If the System did not identify the client, the process ends.
+In order to authenticate the client, the system checks the client's client_secret. If the check is positive, the System confirms the client's authentication and proceeds to the client's authorization. If the result is negative, the system does not confirm the client's authentication.
