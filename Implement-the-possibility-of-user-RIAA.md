@@ -32,3 +32,25 @@ User registration attributes:
 </tr>
               </table>
 </body>
+
+### User registration:
+The user can register using his e-mail account. User registration using the "e-mail" method involves:
+1. initiation of registration using the "e-mail" method;
+1. search for an account by the entered e-mail, which acts as a login;
+1. saving account data (e-mail).
+
+**Initiation of registration using the "e-mail" method.**
+An unregistered user goes to the registration page and initiates it using e-mail, enters e-mail, password, gives consent to data processing and initiates registration.
+
+The system checks the compliance of the entered e-mail and password with the requirements.
+Requirements for e-mail:
+* mailbox@hostname;
+* a-z, 0-9, ".", "-", "_";
+* mandatory presence of the "@" symbol, which separates the user name of the postal system from the domain name;
+* mandatory presence of at least one character "." in the domain name;
+* there must be at least 2 characters between the dot and the "@" symbol;
+* there must be at least four characters to the left of "@".
+Password requirements:
+* number of characters [8-14];
+* available characters [0-9,A-Z, a-z];
+* the alphanumeric part of the password must contain both lowercase and uppercase letters.
