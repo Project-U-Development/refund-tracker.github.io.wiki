@@ -69,7 +69,7 @@ The team wants to validate the use of the service.</td>
 * Implement the possibility of registering a new user.
 * Implement the possibility of user registration, identification, authentication and authorization.
 * Implement the ability to create a Refund.
-* Implement the Refund modification option.
+* Implement the Refund modification.
 * Implement the ability to delete Refund.
 * Implement the ability to change Refund status.
 * Implement the possibility of working with the Refunds list.
@@ -83,10 +83,10 @@ The team wants to validate the use of the service.</td>
 * Implement the possibility of registering a new user.
 * Implement the possibility of user registration, identification, authentication and authorization.
 * Implement the ability to create a Refund.
-* Implement the Refund modification option.
+* Implement the Refund modification.
 * Implement the ability to delete Refund.
 * Implement the ability to change Refund status.
-* Implement the possibility of working with the Refunds magazine.
+* Implement the possibility of working with the Refunds list.
 
 ### 3 step:
 1. Creation of the “Refund Tracker” web application [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
