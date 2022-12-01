@@ -18,14 +18,15 @@ The user is user a resident or a non-resident, company a resident or company a n
 
 ## Map of user needs:
 <body>
-              <table border = "2"  width = "50%" cellpadding = "5">
+              <table border = "3"  width = "50%" cellpadding = "5">
                   <tr>
                   <th > Problems users </th>
                   <th > Opportunities and solutions </th>
                   </tr>
                   <tr>
+                  <td> The customer wants to perform refund control for the returned order</td>
                   <td> text</td>
-                  <td> text</td>
+                  <td>1 step</td>
                   </tr>
 <tr>
                   <td> text</td>
