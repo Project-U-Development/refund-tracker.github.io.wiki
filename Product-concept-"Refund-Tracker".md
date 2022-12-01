@@ -40,7 +40,7 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 ### 1 step:
 1. Creation of the “Refund Tracker” web application:
 1. Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, namely:
-Create a "Write to us" form:
+Form "Write to us" create:
 >  Full name.
 >  E-mail address.
 >  Phone number.
