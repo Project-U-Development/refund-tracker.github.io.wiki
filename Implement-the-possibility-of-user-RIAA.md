@@ -56,3 +56,6 @@ Password requirements:
 * number of characters [8-14];
 * available characters [0-9,A-Z, a-z];
 * the alphanumeric part of the password must contain both lowercase and uppercase letters.
+
+The password requirements must be displayed to the user below the password input field and in case the password value is not entered in accordance with the requirements.
+If the entered e-mail and password do not meet the requirements, the System does not allow the user to initiate registration.
