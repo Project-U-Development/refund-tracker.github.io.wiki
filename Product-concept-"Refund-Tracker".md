@@ -50,7 +50,7 @@ The team wants to validate the use of the service.</td>
               </table>
 </body>
 
-## Product description:
+## Product Description:
 ### 1 step:
 1.  Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, example Form "Write to us" create:
 * Full name.
@@ -73,7 +73,8 @@ The team wants to validate the use of the service.</td>
 1. Creation of the “Refund Tracker” web application [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
 * Implement the possibility of adding and storing a photo of the Refund code.
 * Implement the ability to send a message to remind you about the need to check the account.
-2. Creation of the "Refund Tracker" mobile application.
+
+2. Creation of the "Refund Tracker" mobile application:
 * Implement the possibility of registering a new user.
 * Implement the possibility of user registration.
 * Implement the ability to create a Refund.
@@ -85,5 +86,6 @@ The team wants to validate the use of the service.</td>
 ### 3 step:
 1. Creation of the “Refund Tracker” web application [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
 * Online tracking of the appearance of funds for the return of the order on the User's account.
-2. Creation of the "Refund Tracker" mobile application.
+
+2. Creation of the "Refund Tracker" mobile application:
 * Online tracking of the appearance of funds for the return of the order on the User's account.
