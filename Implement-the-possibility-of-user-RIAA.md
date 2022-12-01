@@ -61,6 +61,7 @@ The password requirements must be displayed to the user below the password input
 If the entered e-mail and password do not meet the requirements, the System does not allow the user to initiate registration.
 
 **Search for an account by the entered e-mail, which acts as a login.**
+
 The system checks the accounts in the database on the server for the presence and complete coincidence of login e-mails with already registered accounts.
 If a complete match between login and e-mail is not found, the System proceeds to e-mail confirmation by sending a message with a link.
 If an account is found, the System does not register the user and reports: "An account with this e-mail already exists. Log in."
