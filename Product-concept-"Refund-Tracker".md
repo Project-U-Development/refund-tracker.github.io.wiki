@@ -81,7 +81,7 @@ The team wants to validate the use of the service.</td>
 
 2. Creation of the "Refund Tracker" mobile application:
 * Implement the possibility of registering a new user.
-* Implement the possibility of user registration.
+* Implement the possibility of user registration, identification, authentication and authorization.
 * Implement the ability to create a Refund.
 * Implement the Refund modification option.
 * Implement the ability to delete Refund.
