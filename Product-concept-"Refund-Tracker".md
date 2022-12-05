@@ -108,7 +108,8 @@ The team wants to validate the use of the service.</td>
 * Implement the possibility of working with the Refunds list.
 
 ### 3 step:
-1. Creation of the “Refund Tracker” mobile  application:
+1. Creation of the “Refund Tracker” web application 
+[Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
 * Online tracking of the appearance of funds for the returned order on the User's account.
 
 2. Creation of the "Refund Tracker" mobile application:
