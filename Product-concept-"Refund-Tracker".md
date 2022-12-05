@@ -1,3 +1,6 @@
+## Why: 
+Nowadays we buy a lot of stuff online — some of the items we send back. And we are not always sure that we got refunded. To avoid this worry and keep track of all the sent back items we would like to create a web application.
+
 ## Description process:
 1. The client placed an order / The client placed an order online.
 1. The client ordered a return.
@@ -45,7 +48,40 @@ The team wants to validate the use of the service.</td>
                   <td>1 step</td>
 </tr>
 
-
+<tr>
+                  <td>3.1  </td>
+                  <td>As a user, I want to be able to create a refund record.                  <td> </td>
+</tr>
+<tr>
+                  <td>3.2  </td>
+                  <td>As a user, I want to be able to upload a photo of the tracking number.
+                  <td> </td>
+</tr>
+<tr>
+                  <td>3.3  </td>
+                  <td> As a user, I want to be able to add a description of the record.
+                  <td> </td>
+</tr>
+<tr>
+                  <td>3.4  </td>
+                  <td> As a user, I want to be able to see the list of my pending/done records.
+                  <td> </td>
+</tr>
+<tr>
+                  <td>3.5  </td>
+                  <td> As a user, I want to be able to see the list of my pending/done records.
+                  <td> </td>
+</tr>
+<tr>
+                  <td>3.6  </td>
+                  <td>As a user, I want to be able to mark the record as being refunded/archived.
+                  <td> </td>
+</tr>
+<tr>
+                  <td>3.7  </td>
+                  <td>As a user, I want to be able to set/configure a reminder for a record to check account status.
+                  <td> </td>
+</tr>
 <tr>
                   <td> 4 </td>
                   <td> The customer wants to perform refund control for the returned order</td>
