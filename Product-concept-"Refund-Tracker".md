@@ -57,14 +57,33 @@ The team wants to validate the use of the service.</td>
 
 ## Product Description:
 ### 1 step:
-1.  Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, create Form "Write to us":
+1. Create a library of unified components:
+* [UI: Button](https://github.com/Project-U-Development/refund-tracker.github.io/issues/5).
+* [UI: Typography](https://github.com/Project-U-Development/refund-tracker.github.io/issues/7).
+* [UI: Input](https://github.com/Project-U-Development/refund-tracker.github.io/issues/6).
+* [UI: Datepicker](https://github.com/Project-U-Development/refund-tracker.github.io/issues/8).
+* [UI: Select](https://github.com/Project-U-Development/refund-tracker.github.io/issues/9).
+* [Checkbox](https://github.com/Project-U-Development/refund-tracker.github.io/issues/1).
+* [UI: Search input](https://github.com/Project-U-Development/refund-tracker.github.io/issues/4).
+* [UI: Error/Success Badge](https://github.com/Project-U-Development/refund-tracker.github.io/issues/2).
+* [UI: Table](https://github.com/Project-U-Development/refund-tracker.github.io/issues/3).
+
+2. Create forms:
+* [Create layout of Refund creation page](https://github.com/Project-U-Development/refund-tracker.github.io/issues/16).
+* [Create layout of login page](https://github.com/Project-U-Development/refund-tracker.github.io/issues/17).
+* [Create layout of signup page](https://github.com/Project-U-Development/refund-tracker.github.io/issues/18).
+* [Create layout of Forget password page](https://github.com/Project-U-Development/refund-tracker.github.io/issues/19).
+* [Create layout of Refund tracker page](https://github.com/Project-U-Development/refund-tracker.github.io/issues/20).
+* [Open Refund creation page when clicking Create refund button](https://github.com/Project-U-Development/refund-tracker.github.io/issues/23).
+
+3. Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, create Form "Write to us":
 * Full name.
 * E-mail address.
 * Phone number.
 * Message text.
 * Button "Send".
 
-2. Creation of the “Refund Tracker” web application 
+4. Creation of the “Refund Tracker” web application 
 [Design link](https://www.figma.com/file/lK8ZJBtGidUgLojOiDNkYn/Refund-tracker?node-id=5970%3A3303)</td>:
 * Implement the possibility of [registering a new user](https://github.com/Project-U-Development/refund-tracker.github.io/wiki/Implement-the-possibility-of-user-RIAA).
 * Implement the possibility of user [registration, identification, authentication and authorization](https://github.com/Project-U-Development/refund-tracker.github.io/wiki/Implement-the-possibility-of-user-RIAA).
