@@ -62,7 +62,7 @@ The user is a resident or a non-resident, company a resident or company a non-re
               </table>
 </body>
 
-### EPIC 2: Assessment of user interest
+### EPIC 2: Technical part
 <body>
               <table border = "4"  width = "50%" cellpadding = "5">
 <tr>
@@ -77,14 +77,20 @@ The user is a resident or a non-resident, company a resident or company a non-re
                   <td> Create a library of unified components.
                   <td>1 step</td> </td>
 <tr>
+              </table>
+</body>
+
+### EPIC 3: Assessment of user interest
+<body>
+              <table border = "4"  width = "50%" cellpadding = "5">
 <tr>
-                  <td> 2 </td>
-                  <td> The user can set Ukrainian or English localization language.</td>
-                  <td> 
-                  <td>1 step</td> </td>
+                  <th > № </th>
+                  <th > User problems</th>
+                  <th > Opportunities and solutions </th>
+                  <th > Step </th>
+</tr>
 <tr>
-<tr>
-                  <td> 3 </td>
+                  <td> 1 </td>
                   <td> The team wants to check users interest in the service.
 The team wants to validate the use of the service.</td>
                   <td> Create a "fake door", example Create form "Write to us".
@@ -106,53 +112,59 @@ The team wants to validate the use of the service.</td>
 </tr>
 <tr>
                   <td> 1 </td>
+                  <td> The user can set Ukrainian or English localization language.</td>
+                  <td> 
+                  <td>1 step</td> </td>
+<tr>
+<tr>
+                  <td> 2 </td>
                   <td> The customer wants to perform refund control for the returned order</td>
                   <td> Creation of the “Refund Tracker” web application. 
                   <td>1 step</td>
 </tr>
 
 <tr>
-                  <td>1.1  </td>
+                  <td>2.1  </td>
                   <td>As a user, I want to be able to create a refund record.                  <td> </td>
 </tr>
 <tr>
-                  <td>1.2  </td>
+                  <td>2.2  </td>
                   <td>As a user, I want to be able to upload a photo of the tracking number.
                   <td> </td>
 </tr>
 <tr>
-                  <td>1.3  </td>
+                  <td>2.3  </td>
                   <td> As a user, I want to be able to add a description of the record.
                   <td> </td>
 </tr>
 <tr>
-                  <td>1.4  </td>
+                  <td>2.4  </td>
                   <td> As a user, I want to be able to see the list of my pending/done records.
                   <td> </td>
 </tr>
 <tr>
-                  <td>1.5  </td>
+                  <td>2.5  </td>
                   <td> As a user, I want to be able to see the list of my pending/done records.
                   <td> </td>
 </tr>
 <tr>
-                  <td>1.6  </td>
+                  <td>2.6  </td>
                   <td>As a user, I want to be able to mark the record as being refunded/archived.
                   <td> </td>
 </tr>
 <tr>
-                  <td>1.7  </td>
+                  <td>2.7  </td>
                   <td>As a user, I want to be able to set/configure a reminder for a record to check account status.
                   <td> </td>
 </tr>
 <tr>
-                  <td> 2 </td>
+                  <td> 3 </td>
                   <td> The customer wants to perform refund control for the returned order</td>
                   <td> Creation of the "Refund Tracker" mobile application.</td>
                   <td>2 step</td>
 </tr>
 <tr>
-                  <td> 3 </td>
+                  <td> 4 </td>
                   <td> The customer wants to perform refund control for the returned order</td>
                   <td> Creation of the online process “Refund Tracker”.</td>
                   <td>3 step</td>
