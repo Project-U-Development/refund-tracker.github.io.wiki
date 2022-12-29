@@ -20,6 +20,47 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 The user is a resident or a non-resident, company a resident or company a non-resident
 
 ## Map of user needs:
+# EPIC 1: REGISTRATION, AUTHORIZATION The user registers, creates his account, can enter the application and manage his account
+<body>
+              <table border = "4"  width = "50%" cellpadding = "5">
+<tr>
+                  <th > № </th>
+                  <th > User problems</th>
+                  <th > Opportunities and solutions </th>
+                  <th > Step </th>
+</tr>
+<tr>
+                  <td> 1 </td>
+                  <td> The user registers create his account, can enter the application, and manages his account</td>
+                  <td> 
+                  <td>1 step</td> </td>
+<tr>
+<tr>
+                  <td> 2 </td>
+                  <td> The user can log in to the system under a previously created account for further work.</td>
+                  <td> 
+                  <td>1 step</td> </td>
+<tr>
+<tr>
+                  <td> 3 </td>
+                  <td> As a User, I can delete my account if this User has not created records in the database.</td>
+                  <td> 
+                  <td>1 step</td> </td>
+<tr>
+<tr>
+                  <td> 4 </td>
+                  <td> As a User, I can deactivate my account (with subsequent deletion), if this User created entries in the database.</td>
+                  <td> 
+                  <td>1 step</td> </td>
+<tr>
+<tr>
+                  <td> 5 </td>
+                  <td> The user can make changes to his account data.</td>
+                  <td> 
+                  <td>1 step</td> </td>
+<tr>
+
+# EPIC 2: WORKING WITH DATA Tracker
 <body>
               <table border = "4"  width = "50%" cellpadding = "5">
 <tr>
