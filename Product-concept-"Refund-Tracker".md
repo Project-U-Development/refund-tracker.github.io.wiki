@@ -62,7 +62,31 @@ The user is a resident or a non-resident, company a resident or company a non-re
               </table>
 </body>
 
-### EPIC 2: WORKING WITH DATA Tracker
+### EPIC 2: Assessment of user interest
+<body>
+              <table border = "4"  width = "50%" cellpadding = "5">
+<tr>
+                  <th > № </th>
+                  <th > User problems</th>
+                  <th > Opportunities and solutions </th>
+                  <th > Step </th>
+</tr>
+<tr>
+                  <td> 1 </td>
+                  <td> The user can set Ukrainian or English localization language.</td>
+                  <td> 
+                  <td>1 step</td> </td>
+<tr>
+<tr>
+                  <td> 2 </td>
+                  <td> Create a "fake door" for the purpose of validating the use of the service and checking the interest of users, create Form "Write to us".</td>
+                  <td> 
+                  <td>1 step</td> </td>
+<tr>
+              </table>
+</body>
+
+### EPIC 3: WORKING WITH DATA Tracker
 
 <body>
               <table border = "4"  width = "50%" cellpadding = "5">
