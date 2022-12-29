@@ -20,7 +20,7 @@ Refund Tracker is a functional system that performs the task of tracking refunds
 The user is a resident or a non-resident, company a resident or company a non-resident
 
 ## Map of user needs:
-# EPIC 1: REGISTRATION, AUTHORIZATION The user registers, creates his account, can enter the application and manage his account
+### EPIC 1: REGISTRATION, AUTHORIZATION The user registers, creates his account, can enter the application and manage his account
 <body>
               <table border = "4"  width = "50%" cellpadding = "5">
 <tr>
@@ -60,7 +60,7 @@ The user is a resident or a non-resident, company a resident or company a non-re
                   <td>1 step</td> </td>
 <tr>
 
-# EPIC 2: WORKING WITH DATA Tracker
+### EPIC 2: WORKING WITH DATA Tracker
 <body>
               <table border = "4"  width = "50%" cellpadding = "5">
 <tr>
